@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**yusrteyeb/yusrteyeb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Yosr**, a Software Engineering student and UI/UX designer.
 
-Here are some ideas to get you started:
+I enjoy designing and developing digital experiences that are clean, functional, and user-focused.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work combines creativity and development — from designing interfaces in Figma and Adobe tools to building full-stack applications using React, Node.js, Express, PHP, and SQL.
+
+I work with technologies like HTML, CSS, JavaScript, Java, Python, C, and C++, and I'm always exploring new tools and improving my skills.
+
+Currently building projects, learning new technologies, and turning ideas into real products.
+
+---
+
+## Fun Facts
+
+* 🐱 I have two cats
+* 🍳 I love cooking
+* ⭐ *JoJo's Bizarre Adventure* is my favorite anime
+* 🎮 Hobbies: cooking, gym, and gaming
